@@ -1,7 +1,7 @@
 {
   "desktop": {
     "version": "2.1.1",
-    "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT-2.1.1.zip",
+    "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
       "Лентата за нова версия е на цялата ширина отгоре и се плъзга плавно.",
       "\"Какво е ново\" и \"Кога да ти напомня пак\" се отварят като прозорци над играта.",
@@ -11,7 +11,7 @@
   },
   "ext": {
     "version": "1.5.17",
-    "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension-1.5.17.zip",
+    "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
       "Лента за нова версия най-отгоре в панела, с избор кога да ти напомни пак.",
       "Версията, която имаш, се вижда в заглавието на панела.",
