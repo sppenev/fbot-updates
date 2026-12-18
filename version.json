@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.5.2",
+    "version": "2.5.3",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Емотиконите в личния чат запълват цялата ширина, по 10 на ред."
+      "Махната е странната черта вдясно от емотикона (cold)."
     ]
   },
   "ext": {
