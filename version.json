@@ -3,14 +3,14 @@
     "version": "2.3.2",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Името на отбора е малко по-голямо, за да се чете."
+      "Името на отбора е малко по-голямо, за да се чете, а сървърът се пише с главни букви (BG11)."
     ]
   },
   "ext": {
     "version": "1.7.2",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Името на отбора е малко по-голямо, за да се чете."
+      "Името на отбора е малко по-голямо, за да се чете, а сървърът се пише с главни букви (BG11)."
     ]
   }
 }
