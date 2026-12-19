@@ -6,7 +6,7 @@
 
 | Продукт | Версия | Дата | Сваляне |
 | --- | --- | --- | --- |
-| F BOT (десктоп) | 2.7.3 | 2026-12-19 | https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip |
+| F BOT (десктоп) | 2.7.4 | 2026-12-19 | https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip |
 | F BOT (разширение) | 1.11.2 | 2026-12-19 | https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip |
 
 Номерът на версията е и във файла `VERSION.txt` вътре в архива.
