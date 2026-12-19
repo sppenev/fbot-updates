@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.6.2",
+    "version": "2.7.0",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Диагностика: във файла battle-fields.json се записва и формата на списъка с отборите в битките (само имена на полета)."
+      "Ново: под Атака и Защита пише срещу кой отбор е битката."
     ]
   },
   "ext": {
-    "version": "1.10.1",
+    "version": "1.11.0",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Ново: отборните битки са с иконите на играта (червена за Атака, син щит за Защита, златна звезда за Банда)."
+      "Ново: под Атака и Защита пише срещу кой отбор е битката."
     ]
   }
 }
