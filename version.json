@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.7.4",
+    "version": "2.7.5",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Ново: диагностика за ваучерите - записва файл data\\voucher-diag.json (само имена на полета и бройки), за да разберем защо картата с ваучерите не се показва в Обобщение."
+      "Ново: диагностиката за ваучерите записва всички видове (имена и бройки) във voucher-diag.json."
     ]
   },
   "ext": {
