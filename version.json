@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.5.3",
+    "version": "2.5.4",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Махната е странната черта вдясно от емотикона (cold)."
+      "Диагностика: при стартиране се записва data\\battle-fields.json с имената на полетата на отборните битки (без стойности)."
     ]
   },
   "ext": {
