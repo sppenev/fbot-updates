@@ -14,10 +14,10 @@
     ]
   },
   "fstats": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/Fstats.zip",
     "notes": [
-      "Фикс: иконата и имената в Fstats вече не казват бот."
+      "Ново: Fstats записва имената на полетата в отговорите на играта (без стойности), за да се види какво още може да се покаже."
     ]
   }
 }
