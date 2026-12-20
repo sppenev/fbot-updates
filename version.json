@@ -14,10 +14,10 @@
     ]
   },
   "fstats": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/Fstats.zip",
     "notes": [
-      "Ново: Fstats - само статистики от играта (монети, опит, понички, история, ваучери) и акаунти, без бота."
+      "Фикс: иконата и имената в Fstats вече не казват бот."
     ]
   }
 }
