@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.9.11",
+    "version": "2.9.12",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Ново: запис на последните заявки към играта (diag/req-log.json), за да се види какво предизвиква екрана \"грешка, презареди\"."
+      "Ново: записът на заявките пази последните 400 вместо 60."
     ]
   },
   "ext": {
