@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.9.20",
+    "version": "2.9.21",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Фикс: понички, взети ръчно в играта при спрян бот, вече се броят в \"Понички днес\"."
+      "Фикс: в Мисии, Дистанционно за, изборите са Мисия, Бос, Тренировки, Специални."
     ]
   },
   "ext": {
-    "version": "1.14.3",
+    "version": "1.14.4",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Ново: без отбор няма таб Чат, връща се сам, щом героят влезе в отбор."
+      "Фикс: в Мисии, Дистанционно за, изборите са Мисия, Бос, Тренировки, Специални."
     ]
   },
   "fstats": {
