@@ -7,7 +7,7 @@
     ]
   },
   "ext": {
-    "version": "1.14.6",
+    "version": "1.14.7",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
       "Ново: разстоянието от 300 мс между заявките и броенето на ръчно взетите понички важат и за добавените акаунти (малкия прозорец)."
