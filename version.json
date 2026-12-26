@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.9.30",
+    "version": "2.9.31",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Диагностика: причините за спиране на модулите и промените в поничките се пазят в diag и след презареждане."
+      "Ръчно похарчена поничка вече не спира модулите."
     ]
   },
   "ext": {
-    "version": "1.14.12",
+    "version": "1.14.13",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Описание и Бележки: празните редове между абзаците вече се показват както в играта."
+      "Ръчно похарчена поничка вече не спира модулите."
     ]
   },
   "fstats": {
