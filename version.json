@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.9.31",
+    "version": "2.9.32",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Ръчно похарчена поничка вече не спира модулите."
+      "Ръчно похарчена поничка вече не спира и мисиите, специалните мисии и дуелите."
     ]
   },
   "ext": {
-    "version": "1.14.13",
+    "version": "1.14.14",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Ръчно похарчена поничка вече не спира модулите."
+      "Ръчно похарчена поничка вече не спира и мисиите, специалните мисии и дуелите."
     ]
   },
   "fstats": {
