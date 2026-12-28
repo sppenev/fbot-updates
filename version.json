@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.10.6",
+    "version": "2.10.7",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Точките в страничния панел са на реда на текста."
+      "Малките превключватели на изключените модули остават в средата на реда."
     ]
   },
   "ext": {
