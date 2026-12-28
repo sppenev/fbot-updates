@@ -1,9 +1,9 @@
 {
   "desktop": {
-    "version": "2.10.1",
+    "version": "2.10.2",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Поправка: имената на модулите в таба Модули пак са в обикновения цвят, не жълти."
+      "Имената на модулите са 14 px и болд 700, както в дизайна."
     ]
   },
   "ext": {
