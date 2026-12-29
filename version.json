@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.10.13",
+    "version": "2.10.14",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Оставащи ваучери: показва се и \"Бустър за работа\" (иконата е временна)."
+      "Иконата на \"Бустър за работа\" е вече истинската."
     ]
   },
   "ext": {
-    "version": "1.15.4",
+    "version": "1.15.5",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Оставащи ваучери: показва се и \"Бустър за работа\" (иконата е временна)."
+      "Иконата на \"Бустър за работа\" е вече истинската."
     ]
   },
   "fstats": {
