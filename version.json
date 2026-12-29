@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.10.14",
+    "version": "2.10.15",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "Иконата на \"Бустър за работа\" е вече истинската."
+      "История: карта на целия ред за последните 30 дни, тултип с датата при посочване на стълб, числата над стълбовете се съкращават при свиване (150К)."
     ]
   },
   "ext": {
-    "version": "1.15.5",
+    "version": "1.15.6",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "Иконата на \"Бустър за работа\" е вече истинската."
+      "История: тултип с датата при посочване на стълб."
     ]
   },
   "fstats": {
