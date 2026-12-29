@@ -1,16 +1,16 @@
 {
   "desktop": {
-    "version": "2.10.16",
+    "version": "2.10.17",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/F-BOT.zip",
     "notes": [
-      "История: месечната карта е само във версията Без игра, в С игра остава седмицата; поправени табовете."
+      "История: долната линия вече е точно под стълбовете."
     ]
   },
   "ext": {
-    "version": "1.15.6",
+    "version": "1.15.7",
     "url": "https://github.com/sppenev/fbot-updates/raw/main/downloads/FBOT-extension.zip",
     "notes": [
-      "История: тултип с датата при посочване на стълб."
+      "История: долната линия вече е точно под стълбовете."
     ]
   },
   "fstats": {
